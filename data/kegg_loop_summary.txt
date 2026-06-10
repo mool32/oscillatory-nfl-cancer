@@ -1,0 +1,9 @@
+KEGG NFL Extraction v3 (bounded DFS, max_depth=6)
+Unique negative feedback loops: 1129472
+Time: 927.5s
+
+Length 2: 8
+Length 3: 98
+Length 4: 1166
+Length 5: 32069
+Length 6: 1096131
